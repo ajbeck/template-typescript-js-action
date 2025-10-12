@@ -1,1 +1,1 @@
-# A TypeScript NodeJS Template
+# A TypeScript NodeJS GitHub Action Template

@@ -1,1 +1,17 @@
-console.log('Hello, World!');
+import * as core from '@actions/core';
+import * as github from '@actions/github';
+
+async function run(): Promise<void> {
+  try {
+    const nameToGreet = core.getInput('who-to-greet');
+    console.log(`Hello ${nameToGreet}!`);
+
+    const time = new Date().toTimeString();
+    core.setOutput('time', time);
+
+    const payload = JSON.stringify(github.context.payload, undefined, 2);
+    core.info(`The event payload: ${payload}`);
+  } catch (error: any) {
+    core.setFailed(`Action failed with error: ${error.message}`);
+  }
+}

@@ -11,6 +11,3 @@ Thumbs.db
 
 # Javascript
 node_modules
-
-# Bundle Output
-dist

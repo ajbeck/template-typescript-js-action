@@ -1,0 +1,13 @@
+name: Template Typescript JS GitHub Action
+description: A template for creating GitHub Actions using TypeScript and JavaScript.
+inputs:
+  who-to-greet:
+    description: "Name to greet"
+    required: false
+    default: "World"
+outputs:
+  time:
+    description: "The time at which the greeting was made"
+runs:
+  using: "node24"
+  main: "dist/index.mjs"
